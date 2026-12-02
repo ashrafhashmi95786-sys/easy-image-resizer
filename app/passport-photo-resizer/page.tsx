@@ -4,8 +4,8 @@ import Link from "next/link";
 const siteUrl = "https://easyimageresizertools.com";
 
 export const metadata: Metadata = {
-  title: "Passport Photo Resizer (35×45 mm)",
-  description: "Create a passport-size photo preset online for free. Resize your photo to 413×531 pixels, preview it and download it in your browser.",
+  title: "Free Passport Photo Resizer Online – 413×531 Pixels",
+  description: "Resize and center-crop a photo to a 413×531 pixel passport-style preset. Preview and download it free in your browser; check official photo rules before use.",
   alternates: { canonical: `${siteUrl}/passport-photo-resizer` },
   openGraph: {
     title: "Passport Photo Resizer Online Free | Easy Image Resizer Tools",
