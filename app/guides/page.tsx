@@ -4,8 +4,8 @@ import Link from "next/link";
 const siteUrl = "https://easyimageresizertools.com";
 
 export const metadata: Metadata = {
-  title: "Image Resizing Guides & FAQs",
-  description: "Practical guides for resizing images to 20KB, 50KB or 100KB, choosing dimensions, compressing photos and preparing passport photos or signatures.",
+  title: "Image Resizing Guides: KB, Photo & Signature Help",
+  description: "Learn to resize images to 20KB, 50KB or 100KB, compress photos, choose dimensions and prepare passport photos or signatures.",
   alternates: { canonical: `${siteUrl}/guides` },
 };
 
@@ -32,7 +32,7 @@ export default function GuidesPage() {
         <li>Download the result only after checking that it remains clear and meets the receiving form's requirements.</li>
       </ol>
       <p><strong>Important:</strong> The selected KB value is a maximum target, not a promise that every image can be encoded at exactly that size. The tool reduces image quality and, if needed, dimensions. Very detailed or unusually large images may not reach a very small limit. Try a larger limit if the result becomes unclear or the target cannot be reached.</p>
-      <p>Go directly to the <Link href="/resize-image-to-50kb" style={linkStyle}>50KB image resizer</Link> or the <Link href="/resize-image-to-100kb" style={linkStyle}>100KB image resizer</Link> to choose a preset target. If your form specifies a different limit, use the custom KB size option and verify the downloaded file before submitting it.</p>
+      <p>Go directly to the <Link href="/resize-image-to-20kb" style={linkStyle}>20KB image resizer</Link>, <Link href="/resize-image-to-50kb" style={linkStyle}>50KB image resizer</Link> or the <Link href="/resize-image-to-100kb" style={linkStyle}>100KB image resizer</Link> to choose a preset target. If your form specifies a different limit, use the custom KB size option and verify the downloaded file before submitting it.</p>
     </article>
 
     <article>
