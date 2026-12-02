@@ -4,12 +4,12 @@ import Link from "next/link";
 const siteUrl = "https://easyimageresizertools.com";
 
 export const metadata: Metadata = {
-  title: "Resize Image to 100KB Online Free",
-  description: "Resize a JPG, PNG or WebP photo to a maximum of 100KB online for free. Preview and download your image in your browser with no sign-up.",
+  title: "Resize Image to 100KB Online – Free JPG, PNG & WebP",
+  description: "Resize a JPG, PNG or WebP image to a maximum of 100KB online for free. Preview the result and download it in your browser—no signup required.",
   alternates: { canonical: `${siteUrl}/resize-image-to-100kb` },
   openGraph: {
-    title: "Resize Image to 100KB Online Free | Easy Image Resizer Tools",
-    description: "Reduce an image to a maximum of 100KB with a free browser-based photo resizer.",
+    title: "Resize Image to 100KB Online – Free JPG, PNG & WebP | Easy Image Resizer Tools",
+    description: "Reduce JPG, PNG and WebP images to a maximum of 100KB with a free browser-based photo resizer. Preview before downloading.",
     url: `${siteUrl}/resize-image-to-100kb`,
     type: "article",
   },

@@ -32,6 +32,7 @@ export default function GuidesPage() {
         <li>Download the result only after checking that it remains clear and meets the receiving form's requirements.</li>
       </ol>
       <p><strong>Important:</strong> The selected KB value is a maximum target, not a promise that every image can be encoded at exactly that size. The tool reduces image quality and, if needed, dimensions. Very detailed or unusually large images may not reach a very small limit. Try a larger limit if the result becomes unclear or the target cannot be reached.</p>
+      <p>Go directly to the <Link href="/resize-image-to-50kb" style={linkStyle}>50KB image resizer</Link> or the <Link href="/resize-image-to-100kb" style={linkStyle}>100KB image resizer</Link> to choose a preset target. If your form specifies a different limit, use the custom KB size option and verify the downloaded file before submitting it.</p>
     </article>
 
     <article>
