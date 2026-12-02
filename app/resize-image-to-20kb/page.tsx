@@ -4,7 +4,7 @@ import Link from "next/link";
 const siteUrl = "https://easyimageresizertools.com";
 
 export const metadata: Metadata = {
-  title: "20KB Image Resizer Online – Free Photo Compressor",
+  title: "Resize Image to 20KB Online – Free | Easy Image Resizer Tools",
   description: "Resize a JPG, PNG or WebP photo to a maximum of 20KB online. Preview and download free in your browser, with no sign-up required.",
   alternates: { canonical: `${siteUrl}/resize-image-to-20kb` },
   openGraph: {
