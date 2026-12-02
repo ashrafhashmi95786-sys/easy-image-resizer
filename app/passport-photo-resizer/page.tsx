@@ -4,11 +4,11 @@ import Link from "next/link";
 const siteUrl = "https://easyimageresizertools.com";
 
 export const metadata: Metadata = {
-  title: "Free Passport Photo Resizer Online – 413×531 Pixels",
-  description: "Resize and center-crop a photo to a 413×531 pixel passport-style preset. Preview and download it free in your browser; check official photo rules before use.",
+  title: "Passport Photo Resizer Online – 413×531 Pixels Free",
+  description: "Resize and crop a photo to 413×531 pixels with this free passport photo resizer. Preview and download online; check official photo rules.",
   alternates: { canonical: `${siteUrl}/passport-photo-resizer` },
   openGraph: {
-    title: "Passport Photo Resizer Online Free | Easy Image Resizer Tools",
+    title: "Passport Photo Resizer – 413×531 Pixels | Easy Image Resizer Tools",
     description: "Resize a photo with a 413×531 pixel passport-size preset using a free browser-based image tool.",
     url: `${siteUrl}/passport-photo-resizer`,
     type: "article",
@@ -23,7 +23,7 @@ export default function PassportPhotoResizerPage() {
       <Link href="/" style={linkStyle}>← Easy Image Resizer Tools home</Link>
       <header style={{ margin: "30px 0" }}>
         <p style={{ color: "#176b50", fontWeight: 700, letterSpacing: 2, fontSize: 12 }}>FREE ONLINE PHOTO TOOL</p>
-        <h1 style={{ fontSize: 40, lineHeight: 1.15 }}>Passport Size Photo Resizer Online</h1>
+        <h1 style={{ fontSize: 40, lineHeight: 1.15 }}>Passport Photo Resizer Online – 413 × 531 Pixels</h1>
         <p>Prepare a passport-size photo using a simple 413 × 531 pixel preset. Choose an image, preview the result and download it directly from your browser without creating an account.</p>
         <p><Link href="/#tools" style={linkStyle}>Open the Passport photo tool →</Link></p>
       </header>
