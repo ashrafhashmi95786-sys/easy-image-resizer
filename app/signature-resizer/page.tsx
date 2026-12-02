@@ -4,11 +4,11 @@ import Link from "next/link";
 const siteUrl = "https://easyimageresizertools.com";
 
 export const metadata: Metadata = {
-  title: "Signature Resizer Online Free – 140×60 Pixels",
-  description: "Resize a signature online for free with a 140×60 pixel preset. Preview and download JPG, PNG or WebP images in your browser—no signup required.",
+  title: "Free Signature Size Reducer Online – 140×60 Pixels",
+  description: "Use this free online signature size reducer to resize an image to a 140×60 pixel preset. Preview and download JPG, PNG or WebP files.",
   alternates: { canonical: `${siteUrl}/signature-resizer` },
   openGraph: {
-    title: "Signature Resizer Online Free – 140×60 Pixels | Easy Image Resizer Tools",
+    title: "Free Signature Size Reducer Online – 140×60 Pixels | Easy Image Resizer Tools",
     description: "Free online signature size reducer. Resize your scanned signature to 140×60 pixels, preview the result and download it directly in your browser. No signup required.",
     url: `${siteUrl}/signature-resizer`,
     type: "article",
