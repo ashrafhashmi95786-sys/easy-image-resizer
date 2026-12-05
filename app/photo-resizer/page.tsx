@@ -4,11 +4,11 @@ import Link from "next/link";
 const siteUrl = "https://easyimageresizertools.com";
 
 export const metadata: Metadata = {
-  title: "Free Photo Resizer Online – Resize JPG, PNG & WebP Photos",
+  title: "Photo Resizer Online – Resize JPG, PNG & WebP",
   description: "Resize photos online for free. Change image dimensions, reduce JPG, PNG or WebP file size, preview the result and download in your browser.",
   alternates: { canonical: `${siteUrl}/photo-resizer` },
   openGraph: {
-    title: "Free Photo Resizer Online – Easy Image Resizer Tools",
+    title: "Photo Resizer Online – Easy Image Resizer Tools",
     description: "Resize JPG, PNG and WebP photos by file size or dimensions. Preview and download your image in your browser.",
     url: `${siteUrl}/photo-resizer`,
     type: "article",
@@ -25,7 +25,7 @@ export default function PhotoResizerPage() {
         <p style={{ color: "#176b50", fontWeight: 700, letterSpacing: 2, fontSize: 12 }}>FREE ONLINE PHOTO TOOL</p>
         <h1 style={{ fontSize: 40, lineHeight: 1.15 }}>Free Photo Resizer Online</h1>
         <p>Need to resize a photo for a website, online form, profile or document? Use this free photo resizer to adjust a JPG, PNG or WebP image by file size or dimensions. Preview the processed photo and download it directly in your browser without creating an account.</p>
-        <p><Link href="/#tools" style={linkStyle}>Open the photo resizer tool →</Link></p>
+        <p><Link href="/#tools" style={linkStyle}>Open image resizing tools →</Link></p>
       </header>
 
       <section>
