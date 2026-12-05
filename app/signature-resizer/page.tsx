@@ -4,11 +4,11 @@ import Link from "next/link";
 const siteUrl = "https://easyimageresizertools.com";
 
 export const metadata: Metadata = {
-  title: "Free Signature Size Reducer Online – 140×60 Pixels",
+  title: "Signature Size Reducer 140×60",
   description: "Use this free online signature size reducer to resize an image to a 140×60 pixel preset. Preview and download JPG, PNG or WebP files.",
   alternates: { canonical: `${siteUrl}/signature-resizer` },
   openGraph: {
-    title: "Free Signature Size Reducer Online – 140×60 Pixels | Easy Image Resizer Tools",
+    title: "Signature Size Reducer 140×60 | Easy Image Resizer Tools",
     description: "Free online signature size reducer. Resize your scanned signature to 140×60 pixels, preview the result and download it directly in your browser. No signup required.",
     url: `${siteUrl}/signature-resizer`,
     type: "article",
@@ -25,7 +25,7 @@ export default function SignatureResizerPage() {
         <p style={{ color: "#176b50", fontWeight: 700, letterSpacing: 2, fontSize: 12 }}>FREE ONLINE IMAGE TOOL</p>
         <h1 style={{ fontSize: 40, lineHeight: 1.15 }}>Signature Resizer Online – Resize Signature to 140×60 Pixels</h1>
         <p>Use this free online signature resizer to resize a scanned or photographed signature with a 140 × 60 pixel starter preset. Preview your signature image and download the result in your browser without creating an account. The preset is a starting point—always check the exact dimensions and file-size rules for your form.</p>
-        <p><Link href="/#tools" style={linkStyle}>Open the Signature resize tool →</Link></p>
+        <p><Link href="/?tool=signature#tools" style={linkStyle}>Open the Signature resize tool →</Link></p>
       </header>
       <section>
         <h2>Why use this online signature resizer?</h2>
@@ -40,7 +40,7 @@ export default function SignatureResizerPage() {
       <section>
         <h2>How to resize a signature image</h2>
         <ol>
-          <li>Open the <Link href="/#tools" style={linkStyle}>Easy Image Resizer Tools workspace</Link>.</li>
+          <li>Open the <Link href="/?tool=signature#tools" style={linkStyle}>Easy Image Resizer Tools workspace</Link>.</li>
           <li>Select <strong>Signature resize</strong> from the available tools.</li>
           <li>Choose your signature image in JPG, PNG or WebP format (up to 20MB).</li>
           <li>Preview the image and select <strong>Process image</strong>.</li>
@@ -101,7 +101,7 @@ export default function SignatureResizerPage() {
         <h3>Q5. Can I resize my signature to 20KB?</h3>
         <p>The signature preset sets dimensions to 140 × 60 pixels, not a guaranteed 20KB file size. If your form requires both limits, use the <Link href="/resize-image-to-20kb" style={linkStyle}>20KB image resizer</Link> after resizing, then verify both the final dimensions and file size.</p>
       </section>
-      <p style={{ marginTop: 36 }}><Link href="/#tools" style={linkStyle}>Resize your signature now →</Link></p>
+      <p style={{ marginTop: 36 }}><Link href="/?tool=signature#tools" style={linkStyle}>Resize your signature now →</Link></p>
     </main>
   );
 }
