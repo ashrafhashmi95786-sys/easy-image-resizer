@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   alternates: { canonical: siteUrl },
   title: { default: "Free Online Image Resizer & Photo Compressor", template: "%s | Easy Image Resizer Tools" },
-  description: "Resize images to 20KB, 50KB or 100KB online. Compress JPG, PNG and WebP photos, make passport-size pictures and resize signatures free in your browser.",
+  description: "Resize images to 20KB, 50KB or 100KB, compress photos, create passport-size pictures, resize signatures and adjust image dimensions — free, right in your browser.",
   applicationName: "Easy Image Resizer Tools",
   icons: {
     icon: [
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     shortcut: [{ url: "/favicon.ico", type: "image/x-icon" }],
   },
   keywords: ["free online image resizer", "photo compressor", "resize image to 20KB", "resize image to 50KB", "resize image to 100KB", "image compressor online", "passport size photo resizer", "signature size reducer", "JPG to PNG", "PNG to JPG"],
-  openGraph: { type: "website", locale: "en_IN", url: siteUrl, siteName: "Easy Image Resizer Tools", title: "Free Online Image Resizer & Photo Compressor", description: "Resize images to 20KB, 50KB or 100KB online. Compress JPG, PNG and WebP photos, make passport-size pictures and resize signatures free in your browser." },
+  openGraph: { type: "website", locale: "en_IN", url: siteUrl, siteName: "Easy Image Resizer Tools", title: "Free Online Image Resizer & Photo Compressor", description: "Resize images to 20KB, 50KB or 100KB, compress photos, create passport-size pictures, resize signatures and adjust image dimensions — free, right in your browser." },
   robots: { index: true, follow: true },
   verification: {
     google: "WmwD7ZOSJjsqZT0z72r0EuQrq-_WSJPm6mFlJf5Fx0o",
