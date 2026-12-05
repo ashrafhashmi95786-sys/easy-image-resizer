@@ -4,11 +4,11 @@ import Link from "next/link";
 const siteUrl = "https://easyimageresizertools.com";
 
 export const metadata: Metadata = {
-  title: "Passport Photo Resizer Online – 413×531 Pixels Free",
+  title: "Passport Photo Resizer 413×531",
   description: "Resize and crop a photo to 413×531 pixels with this free passport photo resizer. Preview and download online; check official photo rules.",
   alternates: { canonical: `${siteUrl}/passport-photo-resizer` },
   openGraph: {
-    title: "Passport Photo Resizer – 413×531 Pixels | Easy Image Resizer Tools",
+    title: "Passport Photo Resizer 413×531 | Easy Image Resizer Tools",
     description: "Resize a photo with a 413×531 pixel passport-size preset using a free browser-based image tool.",
     url: `${siteUrl}/passport-photo-resizer`,
     type: "article",
@@ -25,13 +25,13 @@ export default function PassportPhotoResizerPage() {
         <p style={{ color: "#176b50", fontWeight: 700, letterSpacing: 2, fontSize: 12 }}>FREE ONLINE PHOTO TOOL</p>
         <h1 style={{ fontSize: 40, lineHeight: 1.15 }}>Passport Photo Resizer Online – 413 × 531 Pixels</h1>
         <p>Prepare a passport-size photo using a simple 413 × 531 pixel preset. Choose an image, preview the result and download it directly from your browser without creating an account.</p>
-        <p><Link href="/#tools" style={linkStyle}>Open the Passport photo tool →</Link></p>
+        <p><Link href="/?tool=passport#tools" style={linkStyle}>Open the Passport photo tool →</Link></p>
       </header>
 
       <section>
         <h2>How to make a passport-size photo</h2>
         <ol>
-          <li>Open the <Link href="/#tools" style={linkStyle}>Easy Image Resizer Tools workspace</Link>.</li>
+          <li>Open the <Link href="/?tool=passport#tools" style={linkStyle}>Easy Image Resizer Tools workspace</Link>.</li>
           <li>Select <strong>Passport photo</strong> from the image tools.</li>
           <li>Choose a JPG, PNG or WebP image from your device (up to 20MB).</li>
           <li>Preview the selected photo and press <strong>Process image</strong>.</li>
@@ -88,7 +88,7 @@ export default function PassportPhotoResizerPage() {
         <p>No acceptance is guaranteed. Requirements vary, so compare the final photo with the official instructions for your application.</p>
       </section>
 
-      <p style={{ marginTop: 36 }}><Link href="/#tools" style={linkStyle}>Create a passport-size photo now →</Link></p>
+      <p style={{ marginTop: 36 }}><Link href="/?tool=passport#tools" style={linkStyle}>Create a passport-size photo now →</Link></p>
     </main>
   );
 }
