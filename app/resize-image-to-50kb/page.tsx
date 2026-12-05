@@ -4,12 +4,12 @@ import Link from "next/link";
 const siteUrl = "https://easyimageresizertools.com";
 
 export const metadata: Metadata = {
-  title: "Resize Image to 50KB Online – Free JPG, PNG & WebP",
-  description: "Resize a JPG, PNG or WebP image to a maximum of 50KB online for free. Preview the result and download it in your browser—no signup required.",
+  title: "Resize Image to 50KB Online Free – JPG, PNG & WebP",
+  description: "Resize an image to 50KB online for free. Compress JPG, PNG and WebP photos, preview the result and download your image with no signup required.",
   alternates: { canonical: `${siteUrl}/resize-image-to-50kb` },
   openGraph: {
-    title: "Resize Image to 50KB Online – Free JPG, PNG & WebP",
-    description: "Resize JPG, PNG and WebP images to a maximum of 50KB with this free browser-based image resizer. Preview before downloading.",
+    title: "Resize Image to 50KB Online Free – JPG, PNG & WebP",
+    description: "Resize an image to 50KB online for free. Compress JPG, PNG and WebP photos, preview the result and download your image with no signup required.",
     url: `${siteUrl}/resize-image-to-50kb`,
     type: "article",
   },
@@ -45,6 +45,11 @@ const faqSchema = {
       "@type": "Question",
       name: "What if my image does not reach 50KB?",
       acceptedAnswer: { "@type": "Answer", text: "Try a smaller source image, reduce its dimensions, or choose a higher target size if the receiving website permits it. Some images cannot reach a very small file size while preserving acceptable clarity." }
+    },
+    {
+      "@type": "Question",
+      name: "What dimensions should a 50KB image be?",
+      acceptedAnswer: { "@type": "Answer", text: "There is no fixed width or height for a 50KB image. The required dimensions depend on the website or form where you need to upload it. Check its image-size instructions before resizing." }
     }
   ],
 };
@@ -59,7 +64,7 @@ export default function ResizeImageTo50KBPage() {
         <p style={{ color: "#176b50", fontWeight: 700, letterSpacing: 2, fontSize: 12 }}>FREE ONLINE IMAGE TOOL</p>
         <h1 style={{ fontSize: 40, lineHeight: 1.15 }}>Resize Image to 50KB Online for Free</h1>
         <p>Need to resize an image to 50KB online for a form, application or website? Use this free 50KB image resizer to reduce JPG, PNG and WebP files to a maximum target of 50KB. Process your image in your browser, check the resulting file size and inspect its clarity before downloading.</p>
-        <p><Link href="/#tools" style={linkStyle}>Open the Photo to 50KB tool →</Link></p>
+        <p><Link href="/#tools" style={linkStyle}>Open the 50KB photo resizer →</Link></p>
       </header>
 
       <section>
@@ -77,7 +82,7 @@ export default function ResizeImageTo50KBPage() {
         <h2>How to resize a photo to 50KB online</h2>
         <ol>
           <li>Open the <Link href="/#tools" style={linkStyle}>image workspace</Link> on Easy Image Resizer Tools.</li>
-          <li>Select <strong>Photo to 50KB</strong>.</li>
+          <li>The workspace opens with <strong>Photo to 50KB</strong> selected by default.</li>
           <li>Choose a JPG, PNG or WebP image from your device. The current maximum input size is 20MB.</li>
           <li>Select <strong>Process image</strong> and wait for the output preview.</li>
           <li>Check the displayed file size and make sure the important details are still clear.</li>
@@ -147,6 +152,8 @@ export default function ResizeImageTo50KBPage() {
         <p>Compression can reduce detail, especially for complex photos. Review the preview at a readable size before using the downloaded image.</p>
         <h3>Q5. What if my image does not reach 50KB?</h3>
         <p>Try a smaller source image, reduce its dimensions, or choose a higher file-size limit if the receiving website permits it. Some images cannot reach a very small file size while preserving acceptable clarity.</p>
+        <h3>Q6. What dimensions should a 50KB image be?</h3>
+        <p>There is no fixed width or height for a 50KB image. The required dimensions depend on the website or form where you need to upload it. Check its image-size instructions before resizing.</p>
       </section>
 
       <p style={{ marginTop: 36 }}><Link href="/#tools" style={linkStyle}>Resize your image to 50KB now →</Link></p>
