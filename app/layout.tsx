@@ -9,7 +9,7 @@ const googleAdsenseId = "ca-pub-3619322932821521";
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   alternates: { canonical: siteUrl },
-  title: { default: "Free Online Image Resizer & Photo Compressor", template: "%s | Easy Image Resizer Tools" },
+  title: { default: "Free Image Resizer & Photo Resizer Online", template: "%s | Easy Image Resizer Tools" },
   description: "Resize images to 20KB, 50KB or 100KB, compress photos, create passport photos, resize signatures and adjust dimensions — free in your browser.",
   applicationName: "Easy Image Resizer Tools",
   icons: {
