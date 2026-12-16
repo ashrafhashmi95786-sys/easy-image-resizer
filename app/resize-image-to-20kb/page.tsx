@@ -65,13 +65,13 @@ export default function ResizeImageTo20KBPage() {
         <p style={{ color: "#176b50", fontWeight: 700, letterSpacing: 2, fontSize: 12 }}>FREE ONLINE IMAGE TOOL</p>
         <h1 style={{ fontSize: 40, lineHeight: 1.15 }}>Resize Image to 20KB Online</h1>
         <p>Need to upload a photo with a 20KB file-size limit? Use Easy Image Resizer Tools to reduce a JPG, PNG or WebP image in your browser, check the result and download it.</p>
-        <p><Link href="/#tools" style={linkStyle}>Open the Photo to 20KB tool →</Link></p>
+        <p><Link href="/?tool=20#tools" style={linkStyle}>Open the Photo to 20KB tool →</Link></p>
       </header>
 
       <section>
         <h2>How to reduce an image to 20KB</h2>
         <ol>
-          <li>Open the <Link href="/#tools" style={linkStyle}>image workspace</Link>.</li>
+          <li>Open the <Link href="/?tool=20#tools" style={linkStyle}>image workspace</Link>.</li>
           <li>Select <strong>Photo to 20KB</strong>.</li>
           <li>Choose a JPG, PNG or WebP image from your device. The current maximum input size is 20MB.</li>
           <li>Select <strong>Process image</strong> and wait for the output preview.</li>
@@ -99,7 +99,7 @@ export default function ResizeImageTo20KBPage() {
         <ul>
           <li><Link href="/resize-image-to-50kb" style={linkStyle}>Read the guide to resize an image to 50KB</Link></li>
           <li><Link href="/resize-image-to-100kb" style={linkStyle}>Read the guide to resize an image to 100KB</Link></li>
-          <li><Link href="/#tools" style={linkStyle}>Choose a custom KB limit</Link></li>
+          <li><Link href="/?tool=custom#tools" style={linkStyle}>Choose a custom KB limit</Link></li>
           <li><Link href="/guides" style={linkStyle}>Read image resizing guides and FAQs</Link></li>
         </ul>
       </section>
@@ -116,7 +116,7 @@ export default function ResizeImageTo20KBPage() {
         <p>Strong compression or smaller dimensions can reduce clarity. Always inspect the preview and make sure important details remain readable.</p>
       </section>
 
-      <p style={{ marginTop: 36 }}><Link href="/#tools" style={linkStyle}>Resize your image to 20KB now →</Link></p>
+      <p style={{ marginTop: 36 }}><Link href="/?tool=20#tools" style={linkStyle}>Resize your image to 20KB now →</Link></p>
     </main>
   );
 }
