@@ -106,6 +106,7 @@ export default function ResizeImageTo100KBPage() {
           <li><Link href="/resize-image-to-20kb" style={linkStyle}>Resize an image to 20KB</Link></li>
           <li><Link href="/resize-image-to-50kb" style={linkStyle}>Resize an image to 50KB</Link></li>
           <li><Link href="/guides" style={linkStyle}>Read image resizing guides and FAQs</Link></li>
+          <li><Link href="/image-compressor" style={linkStyle}>Compress an image online</Link></li>
         </ul>
       </section>
 
