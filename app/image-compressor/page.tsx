@@ -4,12 +4,12 @@ import Link from "next/link";
 const siteUrl = "https://easyimageresizertools.com";
 
 export const metadata: Metadata = {
-  title: { absolute: "Free Online Image Compressor for JPG, PNG & WebP" },
-  description: "Compress JPG, PNG and WebP images online for free. Adjust quality, preview smaller files and download in your browser.",
+  title: { absolute: "Free Image Compressor Online – JPG, PNG & WebP" },
+  description: "Reduce image file size online for free. Compress JPG, PNG or WebP, adjust quality, preview the result and download in your browser—no sign-up needed.",
   alternates: { canonical: `${siteUrl}/image-compressor` },
   openGraph: {
-    title: "Free Image Compressor – JPG, PNG & WebP | Easy Image Resizer Tools",
-    description: "Compress JPG, PNG and WebP images in your browser. Adjust quality, preview the result and download without signing up.",
+    title: "Free Image Compressor Online – JPG, PNG & WebP",
+    description: "Reduce image file size in your browser. Compress JPG, PNG or WebP, adjust quality and preview before downloading—no sign-up required.",
     url: `${siteUrl}/image-compressor`,
     type: "article",
   },
