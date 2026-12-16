@@ -25,7 +25,7 @@ export default function ImageCompressorPage() {
         <p style={{ color: "#176b50", fontWeight: 700, letterSpacing: 2, fontSize: 12 }}>FREE ONLINE IMAGE TOOL</p>
         <h1 style={{ fontSize: 40, lineHeight: 1.15 }}>Image Compressor Online – Compress JPG, PNG & WebP</h1>
         <p>Compress JPG, PNG and WebP images online for free with an adjustable quality setting. Preview the smaller image before downloading it directly in your browser. No account or sign-up is required.</p>
-        <p><Link href="/#tools" style={linkStyle}>Open the Image compressor tool →</Link></p>
+        <p><Link href="/?tool=compress#tools" style={linkStyle}>Open the Image compressor tool →</Link></p>
       </header>
       <section>
         <h2>Why use this free online image compressor?</h2>
@@ -40,7 +40,7 @@ export default function ImageCompressorPage() {
       <section>
         <h2>How to compress an image online</h2>
         <ol>
-          <li>Open the <Link href="/#tools" style={linkStyle}>Easy Image Resizer Tools workspace</Link>.</li>
+          <li>Open the <Link href="/?tool=compress#tools" style={linkStyle}>Easy Image Resizer Tools workspace</Link>.</li>
           <li>Select <strong>Image compressor</strong>.</li>
           <li>Choose a JPG, PNG or WebP image from your device. The current input limit is 20MB.</li>
           <li>Adjust the image quality slider. A lower setting can reduce file size but may make details less clear.</li>
@@ -92,7 +92,7 @@ export default function ImageCompressorPage() {
         <h3>Q5. Which image formats does the compressor support?</h3>
         <p>You can select JPG/JPEG, PNG and WebP images. PNG input stays PNG, while JPG and WebP input are exported as JPG by the current tool.</p>
       </section>
-      <p style={{ marginTop: 36 }}><Link href="/#tools" style={linkStyle}>Compress an image now →</Link></p>
+      <p style={{ marginTop: 36 }}><Link href="/?tool=compress#tools" style={linkStyle}>Compress an image now →</Link></p>
     </main>
   );
 }
