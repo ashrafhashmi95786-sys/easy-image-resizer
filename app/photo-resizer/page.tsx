@@ -4,7 +4,7 @@ import Link from "next/link";
 const siteUrl = "https://easyimageresizertools.com";
 
 export const metadata: Metadata = {
-  title: "Photo Resizer Online – Resize JPG, PNG & WebP",
+  title: { absolute: "Free Online Photo Resizer for JPG, PNG & WebP" },
   description: "Resize photos online for free. Change image dimensions, reduce JPG, PNG or WebP file size, preview the result and download in your browser.",
   alternates: { canonical: `${siteUrl}/photo-resizer` },
   openGraph: {
