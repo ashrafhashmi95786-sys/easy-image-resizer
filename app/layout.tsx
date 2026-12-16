@@ -6,6 +6,27 @@ const siteUrl = "https://easyimageresizertools.com";
 const googleAnalyticsId = "G-7TQEJWK2S2";
 const googleAdsenseId = "ca-pub-3619322932821521";
 
+const structuredData = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": `${siteUrl}/#organization`,
+      name: "Easy Image Resizer Tools",
+      url: siteUrl,
+      logo: `${siteUrl}/logo.svg`,
+    },
+    {
+      "@type": "WebSite",
+      "@id": `${siteUrl}/#website`,
+      name: "Easy Image Resizer Tools",
+      url: siteUrl,
+      publisher: { "@id": `${siteUrl}/#organization` },
+      inLanguage: "en",
+    },
+  ],
+};
+
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   alternates: { canonical: siteUrl },
