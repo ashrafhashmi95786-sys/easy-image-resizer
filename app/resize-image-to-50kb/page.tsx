@@ -64,7 +64,7 @@ export default function ResizeImageTo50KBPage() {
         <p style={{ color: "#176b50", fontWeight: 700, letterSpacing: 2, fontSize: 12 }}>FREE ONLINE IMAGE TOOL</p>
         <h1 style={{ fontSize: 40, lineHeight: 1.15 }}>Resize Image to 50KB Online for Free</h1>
         <p>Need to resize an image to 50KB online for a form, application or website? Use this free 50KB image resizer to reduce JPG, PNG and WebP files to a maximum target of 50KB. Process your image in your browser, check the resulting file size and inspect its clarity before downloading.</p>
-        <p><Link href="/#tools" style={linkStyle}>Open the 50KB photo resizer →</Link></p>
+        <p><Link href="/?tool=50#tools" style={linkStyle}>Open the 50KB photo resizer →</Link></p>
       </header>
 
       <section>
@@ -81,7 +81,7 @@ export default function ResizeImageTo50KBPage() {
       <section>
         <h2>How to resize a photo to 50KB online</h2>
         <ol>
-          <li>Open the <Link href="/#tools" style={linkStyle}>image workspace</Link> on Easy Image Resizer Tools.</li>
+          <li>Open the <Link href="/?tool=50#tools" style={linkStyle}>image workspace</Link> on Easy Image Resizer Tools.</li>
           <li>The workspace opens with <strong>Photo to 50KB</strong> selected by default.</li>
           <li>Choose a JPG, PNG or WebP image from your device. The current maximum input size is 20MB.</li>
           <li>Select <strong>Process image</strong> and wait for the output preview.</li>
@@ -135,7 +135,7 @@ export default function ResizeImageTo50KBPage() {
           <li><Link href="/image-compressor" style={linkStyle}>Compress an image online</Link></li>
           <li><Link href="/signature-resizer" style={linkStyle}>Resize a signature image</Link></li>
           <li><Link href="/passport-photo-resizer" style={linkStyle}>Resize a passport photo</Link></li>
-          <li><Link href="/#tools" style={linkStyle}>Choose a custom KB limit</Link></li>
+          <li><Link href="/?tool=custom#tools" style={linkStyle}>Choose a custom KB limit</Link></li>
           <li><Link href="/guides" style={linkStyle}>Read image resizing guides and FAQs</Link></li>
         </ul>
       </section>
@@ -156,7 +156,7 @@ export default function ResizeImageTo50KBPage() {
         <p>There is no fixed width or height for a 50KB image. The required dimensions depend on the website or form where you need to upload it. Check its image-size instructions before resizing.</p>
       </section>
 
-      <p style={{ marginTop: 36 }}><Link href="/#tools" style={linkStyle}>Resize your image to 50KB now →</Link></p>
+      <p style={{ marginTop: 36 }}><Link href="/?tool=50#tools" style={linkStyle}>Resize your image to 50KB now →</Link></p>
     </main>
   );
 }
