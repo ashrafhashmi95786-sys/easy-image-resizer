@@ -4,7 +4,7 @@ import Link from "next/link";
 const siteUrl = "https://easyimageresizertools.com";
 
 export const metadata: Metadata = {
-  title: "Image Resizing Guides: KB, Photo & Signature Help",
+  title: { absolute: "Image Resizing Guides: KB, Photo & Signature" },
   description: "Learn to resize images to 20KB, 50KB or 100KB, compress photos, choose dimensions and prepare passport photos or signatures.",
   alternates: { canonical: `${siteUrl}/guides` },
 };
