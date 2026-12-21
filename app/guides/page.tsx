@@ -13,6 +13,68 @@ const linkStyle = { color: "#176b50", fontWeight: 700 };
 
 export default function GuidesPage() {
   return <main style={{maxWidth:820,margin:"0 auto",padding:"48px 24px 72px",lineHeight:1.8,color:"#202923"}}>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is Easy Image Resizer Tools free?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. The image tools are currently available to use without creating an account or paying a fee. Internet access may be needed to open the website."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Are my photos uploaded?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The image processing in this tool runs in your browser. The app does not intentionally send selected image files to its application servers. See the Privacy Policy for hosting-related details."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which image formats can I select?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "You can select JPG/JPEG, PNG and WebP files up to 20MB. The conversion tools let you create JPG or PNG output."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why did my image not reach the requested KB size?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Some images contain too much detail to fit a very small limit while remaining within the tool's minimum quality and dimension settings. Try a higher target size or a smaller source image."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Will a passport photo or signature preset be accepted by every form?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. These are starter dimensions only. Always follow the official requirements for the specific application."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I crop a specific area of an image?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. In the Quick crop workspace, drag inside the crop frame to move the selected area. Use the frame handles to resize it, then process the image and check the result preview."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What should I do if processing fails?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Check that the file is a supported format and under 20MB, try another browser, and avoid closing the tab while processing. If the problem continues, use the Contact & Feedback page and include the tool name, browser and steps that caused the issue. Do not send private images."
+      }
+    }
+  ]
+}) }} />
     <Link href="/" style={linkStyle}>← Back to Easy Image Resizer Tools</Link>
     <header style={{margin:"32px 0"}}>
       <p style={{color:"#176b50",fontWeight:700,letterSpacing:2,fontSize:12}}>IMAGE HELP CENTRE</p>
