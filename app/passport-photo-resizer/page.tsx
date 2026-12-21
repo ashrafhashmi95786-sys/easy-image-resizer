@@ -20,6 +20,44 @@ const linkStyle = { color: "#176b50", fontWeight: 700 };
 export default function PassportPhotoResizerPage() {
   return (
     <main style={{ maxWidth: 820, margin: "0 auto", padding: "40px 24px 72px", lineHeight: 1.8, color: "#202923" }}>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is this passport photo resizer free?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. It is currently free to use and does not require sign-up."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does it create a 35 × 45 mm photo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It creates a 413 × 531 pixel image, an approximate 35 × 45 mm portrait at 300 DPI. Always check the receiving authority's required dimensions and print settings."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does it remove or change the background?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. The current preset resizes and center-crops the image; it does not replace the background."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Will every passport or visa office accept the result?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No acceptance is guaranteed. Requirements vary, so compare the final photo with the official instructions for your application."
+      }
+    }
+  ]
+}) }} />
       <Link href="/" style={linkStyle}>← Easy Image Resizer Tools home</Link>
       <header style={{ margin: "30px 0" }}>
         <p style={{ color: "#176b50", fontWeight: 700, letterSpacing: 2, fontSize: 12 }}>FREE ONLINE PHOTO TOOL</p>

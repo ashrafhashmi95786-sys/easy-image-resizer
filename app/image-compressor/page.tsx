@@ -20,6 +20,52 @@ const linkStyle = { color: "#176b50", fontWeight: 700 };
 export default function ImageCompressorPage() {
   return (
     <main style={{ maxWidth: 820, margin: "0 auto", padding: "40px 24px 72px", lineHeight: 1.8, color: "#202923" }}>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Q1. Is this image compressor free?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. It is currently free to use and does not require sign-up."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Q2. Will it compress an image to an exact KB size?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. The compressor uses a quality setting rather than an exact KB target. Use the 20KB , 50KB , 100KB or Custom KB tools when you have a file-size limit."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Q3. Will my image become blurry?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Lower quality and smaller dimensions can reduce detail. Review the preview and choose a higher quality setting if the result is not clear enough."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Q4. Can I compress an image on my phone?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Open the website in a modern mobile browser, select an image and process it. Check the downloaded file before uploading it elsewhere."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Q5. Which image formats does the compressor support?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "You can select JPG/JPEG, PNG and WebP images. PNG input stays PNG, while JPG and WebP input are exported as JPG by the current tool."
+      }
+    }
+  ]
+}) }} />
       <Link href="/" style={linkStyle}>← Easy Image Resizer Tools home</Link>
       <header style={{ margin: "30px 0" }}>
         <p style={{ color: "#176b50", fontWeight: 700, letterSpacing: 2, fontSize: 12 }}>FREE ONLINE IMAGE TOOL</p>

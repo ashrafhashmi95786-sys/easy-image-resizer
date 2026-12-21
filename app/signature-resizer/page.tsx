@@ -20,6 +20,52 @@ const linkStyle = { color: "#176b50", fontWeight: 700 };
 export default function SignatureResizerPage() {
   return (
     <main style={{ maxWidth: 820, margin: "0 auto", padding: "40px 24px 72px", lineHeight: 1.8, color: "#202923" }}>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Q1. Is this signature resizer free?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. It is currently free to use and does not require sign-up."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Q2. Can I resize my signature to 140 × 60 pixels?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Select the Signature resize tool to use the 140 × 60 pixel starter preset. Confirm the required dimensions for your particular application before submitting."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Q3. Can I use the resized signature for every government form?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Not necessarily. Each form may have its own image dimensions, file-size and format requirements. Always follow the official instructions."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Q4. Does the tool make the signature background transparent?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. It does not remove or replace the background."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Q5. Can I resize my signature to 20KB?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The signature preset sets dimensions to 140 × 60 pixels, not a guaranteed 20KB file size. If your form requires both limits, use the 20KB image resizer after resizing, then verify both the final dimensions and file size."
+      }
+    }
+  ]
+}) }} />
       <Link href="/" style={linkStyle}>← Easy Image Resizer Tools home</Link>
       <header style={{ margin: "30px 0" }}>
         <p style={{ color: "#176b50", fontWeight: 700, letterSpacing: 2, fontSize: 12 }}>FREE ONLINE IMAGE TOOL</p>
