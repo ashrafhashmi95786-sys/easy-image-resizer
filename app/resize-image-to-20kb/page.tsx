@@ -5,11 +5,11 @@ const siteUrl = "https://easyimageresizertools.com";
 
 export const metadata: Metadata = {
   title: { absolute: "Resize Image to 20KB Online Free | JPG, PNG & WebP" },
-  description: "Resize JPG, PNG or WebP images to a maximum of 20KB online. Preview file size and clarity, then download free in your browser—no sign-up.",
+  description: "Resize a photo to 20KB or less online. Compress JPG, PNG and WebP images, check the result before download, and use the free browser-based tool without signing up.",
   alternates: { canonical: `${siteUrl}/resize-image-to-20kb` },
   openGraph: {
     title: "Resize Image to 20KB Online Free | JPG, PNG & WebP",
-    description: "Make an image no larger than 20KB with this free browser-based resizer. Preview the result before downloading.",
+    description: "Make a photo 20KB or smaller with this free online image resizer. Preview the compressed result before downloading it in your browser.",
     url: `${siteUrl}/resize-image-to-20kb`,
     type: "article",
   },
