@@ -73,6 +73,17 @@ export default function SignatureResizerPage() {
         <p>Use this free online signature resizer to resize a scanned or photographed signature with a 140 × 60 pixel starter preset. Preview your signature image and download the result in your browser without creating an account. The preset is a starting point—always check the exact dimensions and file-size rules for your form.</p>
         <p><Link href="/?tool=signature#tools" style={linkStyle}>Open the Signature resize tool →</Link></p>
       </header>
+
+      <section>
+        <h2>Signature upload checklist</h2>
+        <p><strong>Quick answer:</strong> The 140 × 60 pixel setting is a starter preset, not a universal requirement. Use it only when it matches the dimensions stated by the receiving form.</p>
+        <ul>
+          <li>Check the official pixel dimensions and maximum file size before resizing.</li>
+          <li>Confirm the accepted image format and any background or colour requirements.</li>
+          <li>After downloading, reopen the file and verify that the signature is fully visible and readable.</li>
+          <li>Do not rely on the preset alone as proof that a government, bank or exam portal will accept the image.</li>
+        </ul>
+      </section>
       <section>
         <h2>Why use this online signature resizer?</h2>
         <ul>
