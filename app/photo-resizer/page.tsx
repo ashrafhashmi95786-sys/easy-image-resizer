@@ -67,6 +67,16 @@ export default function PhotoResizerPage() {
       </header>
 
       <section>
+        <h2>Which photo resize setting should you choose?</h2>
+        <p><strong>Quick answer:</strong> Choose a KB target when the upload rule is about maximum file size. Choose custom dimensions when it specifies pixel width and height. If the form gives both requirements, check both after processing.</p>
+        <ul>
+          <li><strong>File-size limit:</strong> use 20KB, 50KB, 100KB or a custom KB target.</li>
+          <li><strong>Pixel dimensions:</strong> use Custom dimensions and enter the exact width and height requested.</li>
+          <li><strong>Format:</strong> select an output format accepted by the destination; do not assume every portal accepts WebP.</li>
+        </ul>
+      </section>
+
+      <section>
         <h2>Resize a photo by file size or dimensions</h2>
         <p>Different websites ask for different image requirements. Some set a maximum file size in KB, while others specify exact width and height in pixels. Choose the setting that matches the instructions for the website or form where you plan to use your photo.</p>
         <ul>
@@ -123,13 +133,13 @@ export default function PhotoResizerPage() {
 
       <section>
         <h2>Frequently asked questions</h2>
-        <h3>Is this photo resizer free?</h3>
+        <h3>Q1. Is this photo resizer free?</h3>
         <p>Yes. The photo tools are currently free to use and do not require an account.</p>
-        <h3>Can I resize JPG, PNG and WebP photos?</h3>
+        <h3>Q2. Can I resize JPG, PNG and WebP photos?</h3>
         <p>Yes. The workspace accepts JPG/JPEG, PNG and WebP images.</p>
-        <h3>Can I set an exact photo size in KB?</h3>
+        <h3>Q3. Can I set an exact photo size in KB?</h3>
         <p>You can choose a maximum target such as 20KB, 50KB or 100KB, or enter a custom target between 5KB and 2,000KB. The final file size depends on the source photo and compression limits.</p>
-        <h3>Can I change photo width and height?</h3>
+        <h3>Q4. Can I change photo width and height?</h3>
         <p>Yes. Select Custom dimensions in the workspace and enter the width and height required by your destination.</p>
       </section>
 

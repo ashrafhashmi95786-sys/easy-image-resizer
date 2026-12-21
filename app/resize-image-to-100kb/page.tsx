@@ -69,6 +69,12 @@ export default function ResizeImageTo100KBPage() {
       </header>
 
       <section>
+        <h2>When a 100KB image limit is specified</h2>
+        <p><strong>Quick answer:</strong> Choose the 100KB preset when the destination allows an image up to 100KB. The output may be smaller than 100KB; the tool is not intended to pad a file to an exact size.</p>
+        <p>A 100KB allowance may preserve more detail than a much smaller limit, but clarity still depends on the source image and its dimensions. Check whether the destination also requires a specific pixel size, aspect ratio or file format, then inspect the downloaded image before submitting it.</p>
+      </section>
+
+      <section>
         <h2>How to reduce an image to 100KB</h2>
         <ol>
           <li>Open the <Link href="/?tool=100#tools" style={linkStyle}>image workspace</Link> on Easy Image Resizer Tools.</li>
@@ -112,13 +118,13 @@ export default function ResizeImageTo100KBPage() {
 
       <section>
         <h2>Frequently asked questions</h2>
-        <h3>Is this 100KB image resizer free?</h3>
+        <h3>Q1. Is this 100KB image resizer free?</h3>
         <p>Yes. The tool is currently free to use and does not require an account.</p>
-        <h3>Can I resize an image to 100KB on my phone?</h3>
+        <h3>Q2. Can I resize an image to 100KB on my phone?</h3>
         <p>Yes. Open the website in a modern mobile browser, choose a photo and process it. Check the downloaded file before uploading it to another app.</p>
-        <h3>Will the output be exactly 100KB?</h3>
+        <h3>Q3. Will the output be exactly 100KB?</h3>
         <p>The target is a maximum file size. The final image may be smaller than 100KB depending on its content and compression result.</p>
-        <h3>What if my image cannot reach 100KB?</h3>
+        <h3>Q4. What if my image cannot reach 100KB?</h3>
         <p>Try a smaller source image or reduce its dimensions. If the receiving form permits it, choose a higher file-size limit instead of making the image too unclear.</p>
       </section>
 

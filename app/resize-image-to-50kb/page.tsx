@@ -68,6 +68,12 @@ export default function ResizeImageTo50KBPage() {
       </header>
 
       <section>
+        <h2>50KB image requirements: file size versus dimensions</h2>
+        <p><strong>Quick answer:</strong> A 50KB limit controls how much storage the image file uses; it does not define the image's pixel dimensions. A form can require both a maximum of 50KB and a separate width, height or aspect ratio.</p>
+        <p>Before processing, read the destination's full upload rules. After downloading, verify the file size, dimensions and accepted format separately. If the portal rejects the image, compare its error message with each requirement rather than repeatedly compressing the same file.</p>
+      </section>
+
+      <section>
         <h2>Why use Easy Image Resizer Tools?</h2>
         <ul>
           <li>Free to use, with no account or signup required.</li>

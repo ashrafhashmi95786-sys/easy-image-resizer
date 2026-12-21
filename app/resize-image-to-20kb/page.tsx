@@ -69,6 +69,16 @@ export default function ResizeImageTo20KBPage() {
       </header>
 
       <section>
+        <h2>20KB image resize: important checks</h2>
+        <p><strong>Quick answer:</strong> Use the 20KB preset when the upload instructions set 20KB as the maximum file size. It does not mean the image will be exactly 20KB, and it does not set a required pixel width or height.</p>
+        <ul>
+          <li>Check whether the destination also specifies dimensions, file format or a minimum image quality.</li>
+          <li>Keep the original image as a backup and inspect the processed preview before downloading.</li>
+          <li>If the result is not clear enough, try cropping unnecessary background or use a larger limit only if the receiving form permits it.</li>
+        </ul>
+      </section>
+
+      <section>
         <h2>How to reduce an image to 20KB</h2>
         <ol>
           <li>Open the <Link href="/?tool=20#tools" style={linkStyle}>image workspace</Link>.</li>
@@ -107,13 +117,13 @@ export default function ResizeImageTo20KBPage() {
 
       <section>
         <h2>Frequently asked questions</h2>
-        <h3>Is this 20KB image resizer free?</h3>
+        <h3>Q1. Is this 20KB image resizer free?</h3>
         <p>Yes. The tool is currently free to use and does not require an account.</p>
-        <h3>Can I resize a photo from my phone?</h3>
+        <h3>Q2. Can I resize a photo from my phone?</h3>
         <p>Yes. Open the website in a modern mobile browser, choose a photo and process it. Check the downloaded file before uploading it to another app.</p>
-        <h3>Will the output be exactly 20KB?</h3>
+        <h3>Q3. Will the output be exactly 20KB?</h3>
         <p>The target is a maximum file size, not a guarantee of an exact 20KB file. The final size depends on the original image and compression limits.</p>
-        <h3>Will reducing an image to 20KB make it blurry?</h3>
+        <h3>Q4. Will reducing an image to 20KB make it blurry?</h3>
         <p>Strong compression or smaller dimensions can reduce clarity. Always inspect the preview and make sure important details remain readable.</p>
       </section>
 
