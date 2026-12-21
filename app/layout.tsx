@@ -24,6 +24,28 @@ const structuredData = {
       publisher: { "@id": `${siteUrl}/#organization` },
       inLanguage: "en",
     },
+    {
+      "@type": "WebApplication",
+      "@id": `${siteUrl}/#webapplication`,
+      name: "Easy Image Resizer Tools",
+      url: siteUrl,
+      applicationCategory: "UtilitiesApplication",
+      operatingSystem: "Any",
+      browserRequirements: "A modern web browser with JavaScript enabled",
+      description: "Free browser-based tools to resize and compress JPG, PNG and WebP images, crop photos, set custom dimensions, and convert image formats.",
+      offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
+      featureList: [
+        "Resize images to a maximum target of 20KB, 50KB or 100KB",
+        "Custom image file-size targets from 5KB to 2000KB",
+        "Image compression and quality adjustment",
+        "Custom pixel dimensions and quick crop",
+        "Passport-style photo and signature starter presets",
+        "JPG and PNG conversion",
+        "Local in-browser image processing"
+      ],
+      publisher: { "@id": `${siteUrl}/#organization` },
+      inLanguage: "en"
+    },
   ],
 };
 
