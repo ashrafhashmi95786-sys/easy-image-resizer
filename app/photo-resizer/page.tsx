@@ -20,6 +20,44 @@ const linkStyle = { color: "#176b50", fontWeight: 700 };
 export default function PhotoResizerPage() {
   return (
     <main style={{ maxWidth: 820, margin: "0 auto", padding: "40px 24px 72px", lineHeight: 1.8, color: "#202923" }}>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is this photo resizer free?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. The photo tools are currently free to use and do not require an account."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I resize JPG, PNG and WebP photos?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. The workspace accepts JPG/JPEG, PNG and WebP images."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I set an exact photo size in KB?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "You can choose a maximum target such as 20KB, 50KB or 100KB, or enter a custom target between 5KB and 2,000KB. The final file size depends on the source photo and compression limits."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I change photo width and height?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Select Custom dimensions in the workspace and enter the width and height required by your destination."
+      }
+    }
+  ]
+}) }} />
       <Link href="/" style={linkStyle}>← Easy Image Resizer Tools home</Link>
       <header style={{ margin: "30px 0" }}>
         <p style={{ color: "#176b50", fontWeight: 700, letterSpacing: 2, fontSize: 12 }}>FREE ONLINE PHOTO TOOL</p>
