@@ -5,11 +5,11 @@ const siteUrl = "https://easyimageresizertools.com";
 
 export const metadata: Metadata = {
   title: { absolute: "Free Photo Resizer Online – Resize JPG, PNG & WebP" },
-  description: "Resize photos by file size or pixel dimensions. Edit JPG, PNG or WebP images, preview the result and download free in your browser.",
+  description: "Resize a photo online by KB file size or pixel dimensions. Edit JPG, PNG and WebP images, preview the result and download free in your browser—no sign-up.",
   alternates: { canonical: `${siteUrl}/photo-resizer` },
   openGraph: {
     title: "Free Photo Resizer Online – Resize JPG, PNG & WebP",
-    description: "Change photo dimensions or reduce file size for online forms and websites. Preview and download your JPG, PNG or WebP image in your browser.",
+    description: "Resize photos online by file size or dimensions. Reduce JPG, PNG and WebP images, preview the result and download free without creating an account.",
     url: `${siteUrl}/photo-resizer`,
     type: "article",
   },
