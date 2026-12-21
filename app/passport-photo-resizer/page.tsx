@@ -5,11 +5,11 @@ const siteUrl = "https://easyimageresizertools.com";
 
 export const metadata: Metadata = {
   title: { absolute: "Passport Photo Resizer Online – 413×531 Pixels" },
-  description: "Create a 413×531 pixel passport-style photo with a centered crop. Preview and download free in your browser; check your application photo rules.",
+  description: "Create a passport-style photo with a 413 × 531 pixel preset and centered crop. Preview and download free; check your country's official photo rules before applying.",
   alternates: { canonical: `${siteUrl}/passport-photo-resizer` },
   openGraph: {
     title: "Passport Photo Resizer Online – 413×531 Pixels",
-    description: "Use a free browser-based passport photo tool with a 413×531 pixel preset and centered crop. Check official photo requirements before submitting.",
+    description: "Make a passport-size photo online with a 413 × 531 pixel preset and centered crop. Preview and download free, then verify the official photo requirements.",
     url: `${siteUrl}/passport-photo-resizer`,
     type: "article",
   },
