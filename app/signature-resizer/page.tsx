@@ -5,7 +5,7 @@ const siteUrl = "https://easyimageresizertools.com";
 
 export const metadata: Metadata = {
   title: "Signature Resizer 140×60 Pixels",
-  description: "Use this free signature size reducer to resize a signature image to a 140 × 60 pixel starter size. Preview and download in your browser; check your form's rules.",
+  description: "Resize a signature image to a 140 × 60 pixel starter size. Preview and download free in your browser; check your form's requirements.",
   alternates: { canonical: `${siteUrl}/signature-resizer` },
   openGraph: {
     title: "Signature Resizer 140×60 Pixels",
