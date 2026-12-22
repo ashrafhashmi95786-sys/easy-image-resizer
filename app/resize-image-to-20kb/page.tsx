@@ -5,7 +5,7 @@ const siteUrl = "https://easyimageresizertools.com";
 
 export const metadata: Metadata = {
   title: { absolute: "Resize Image to 20KB Online Free | JPG, PNG & WebP" },
-  description: "Resize a photo to 20KB or less online. Compress JPG, PNG and WebP images, check the result before download, and use the free browser-based tool without signing up.",
+  description: "Resize photos to 20KB or less online. Compress JPG, PNG and WebP, preview the result, and download free in your browser without signing up.",
   alternates: { canonical: `${siteUrl}/resize-image-to-20kb` },
   openGraph: {
     title: "Resize Image to 20KB Online Free | JPG, PNG & WebP",
